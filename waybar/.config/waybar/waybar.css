@@ -1,0 +1,10 @@
+/* waybar.css — paleta de cores base (importada pelo style2.css / style.css)
+   Define @color0 como cor de destaque principal (azul gelo Catppuccin)
+*/
+
+@define-color color0 #ffffff;
+@define-color color1 #cdd6f4;
+@define-color color2 #11111b;
+@define-color surface #1e1e2e;
+@define-color overlay #313244;
+@define-color muted   #6c7086;

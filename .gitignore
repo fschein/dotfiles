@@ -1,0 +1,11 @@
+# cache / lixo
+*.log
+.cache/
+.DS_Store
+
+# nvim
+lazy/
+plugin/
+
+# backups
+*.old

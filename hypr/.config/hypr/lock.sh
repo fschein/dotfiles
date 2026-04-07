@@ -1,0 +1,17 @@
+swaylock \                   
+-f \
+-c 282a36ff \
+--inside-color 44475a80 \
+--ring-color 6272a4ff \
+--line-color 00000000 \
+--text-color f8f8f2ff \
+--key-hl-color ff79c6ff \
+--caps-lock-key-hl-color ffb86cff \
+--inside-caps-lock-color 44475aff \
+--ring-caps-lock-color ffb86cff \
+--line-caps-lock-color ffb86cff \
+--text-caps-lock-color f8f8f2ff \
+--indicator-radius 80 \
+--indicator-thickness 20 \
+--show-failed-attempts \
+--indicator-caps-lock

@@ -1,0 +1,55 @@
+/* Modern Glassmorphism (Catppuccin) Wofi Theme */
+
+* {
+    font-family: "Inter", "Roboto", "Helvetica", "Arial", sans-serif;
+    font-size: 14px;
+    border: none;
+}
+
+#window {
+    background-color: transparent;
+}
+
+#outer-box {
+    background-color: rgba(30, 30, 46, 0.85); /* Fundo escuro semi-transparente */
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    border-radius: 12px;
+    margin: 10px;
+    padding: 15px;
+}
+
+#input {
+    background-color: rgba(255, 255, 255, 0.05); /* Fundo sutil para o campo de busca */
+    color: #cdd6f4;           
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+#input:focus {
+    box-shadow: 0 0 0 1px #cdd6f4;
+}
+
+#scroll {
+    margin-top: 5px;
+}
+
+#entry {
+    padding: 8px;
+    border-radius: 8px;
+    color: #a6adc8;
+    background-color: transparent;
+}
+
+#entry:selected {
+    background-color: rgba(205, 214, 244, 0.15); /* Destaque suave (highlight) */
+}
+
+#text:selected {
+    color: #ffffff;            
+}
+
+#text {
+    padding: 0px 5px;
+}
